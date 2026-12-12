@@ -43,7 +43,7 @@ git clone git@github.com:2lucas0/uuv-navigation-research.git ~/uuv_research
 cd ~/uuv_research
 python3 -m venv --system-site-packages .venv
 ~/uuv_research/uuv-shell                      # all further commands inside this shell
-cd ros2_ws && vcs import src < ../uuv.repos
+mkdir -p ros2_ws/src && cd ros2_ws && vcs import src < ../uuv.repos
 colcon build --symlink-install
 source install/setup.bash
 ```

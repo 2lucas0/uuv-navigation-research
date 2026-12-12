@@ -1,5 +1,5 @@
 # Third-party ROS 2 packages, pinned.
-# Import:  cd ros2_ws && vcs import src < ../uuv.repos
+# Import:  mkdir -p ros2_ws/src && cd ros2_ws && vcs import src < ../uuv.repos
 #
 # Not part of the workspace, but required (see README):
 #   Stonefish library  https://github.com/patrykcieslak/stonefish  @ 09208f913daf688cc8abc775d45742c860c81f19 (v1.6.0)
