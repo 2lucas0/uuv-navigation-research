@@ -1,0 +1,17 @@
+# Third-party ROS 2 packages, pinned.
+# Import:  cd ros2_ws && vcs import src < ../uuv.repos
+#
+# Not part of the workspace, but required (see README):
+#   Stonefish library  https://github.com/patrykcieslak/stonefish  @ 09208f913daf688cc8abc775d45742c860c81f19 (v1.6.0)
+
+repositories:
+  stonefish_ros2:
+    type: git
+    url: https://github.com/patrykcieslak/stonefish_ros2.git
+    version: 6646e7ac25eed982f37f807abc7b545dbd2d6648
+  stonefish_bluerov2:
+    type: git
+    # Fork of https://github.com/bvibhav/stonefish_bluerov2 (Apache-2.0),
+    # upstream base 6448383af6b7ef6083b0eac2c08102660591e318, patched for Stonefish 1.6.0.
+    url: https://github.com/2lucas0/stonefish_bluerov2.git
+    version: ef443bed894462175aad523c325ebf294e9847e4

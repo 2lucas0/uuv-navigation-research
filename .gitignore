@@ -1,0 +1,43 @@
+# .gitignore for ~/uuv_research (repository root)
+# Principle: only own, small files go into the repo. Third-party code is pinned in uuv.repos,
+# recorded data lives outside (later GitHub Releases / Zenodo).
+
+# --- colcon / ROS 2
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+log/
+
+# --- third-party packages (fetched with `vcs import`, see uuv.repos)
+ros2_ws/src/stonefish_ros2/
+ros2_ws/src/stonefish_bluerov2/
+
+# --- Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- data and recordings (only the description stays in the repo)
+data/*
+!data/README.md
+*.db3
+*.mcap
+*.bag
+
+# --- logs (contain absolute local paths)
+*.log
+audit.txt
+
+# --- backups (git replaces them; old states are commits/tags)
+*.orig
+*.bak*
+*.scn.*
+*~
+*.swp
+
+# --- editor / system
+.vscode/
+.idea/
+.DS_Store

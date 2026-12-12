@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Startet eine saubere Shell fuer das UUV-Projekt (ohne ~/.bashrc, ohne MA_ws)
+keep=(HOME USER LOGNAME TERM DISPLAY XAUTHORITY WAYLAND_DISPLAY XDG_RUNTIME_DIR XDG_SESSION_TYPE XDG_DATA_DIRS DBUS_SESSION_BUS_ADDRESS LANG)
+args=()
+for v in "${keep[@]}"; do [ -n "${!v-}" ] && args+=("$v=${!v}"); done
+exec env -i "${args[@]}" PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+  bash --noprofile --rcfile "$HOME/uuv_research/uuv_rc.sh" -i
